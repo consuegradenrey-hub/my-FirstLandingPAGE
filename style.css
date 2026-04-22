@@ -1,0 +1,488 @@
+/* =============================================
+   DENREY PORTFOLIO — style.css
+   Dark Techy Theme | Space Grotesk + JetBrains Mono
+   ============================================= */
+
+/* === RESET & BASE === */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: #060b14;
+  color: #e2e8f0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === NAVIGATION === */
+.pf-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2.5rem;
+  border-bottom: 1px solid rgba(0, 255, 179, 0.12);
+  position: sticky;
+  top: 0;
+  background: rgba(6, 11, 20, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 100;
+}
+
+.pf-logo {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.1rem;
+  color: #00ffb3;
+  letter-spacing: 0.08em;
+}
+
+.pf-logo span {
+  color: #4f8bff;
+}
+
+.pf-nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.pf-nav-links a {
+  text-decoration: none;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.pf-nav-links a:hover {
+  color: #00ffb3;
+}
+
+/* === HERO === */
+.pf-hero {
+  padding: 6rem 2.5rem 4rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.pf-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: #4f8bff;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pf-tag::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: #4f8bff;
+}
+
+.pf-hero h1 {
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #f0f6ff;
+  margin-bottom: 1.2rem;
+}
+
+.pf-hero h1 .accent {
+  color: #00ffb3;
+}
+
+.pf-hero p {
+  font-size: 1.05rem;
+  color: #64748b;
+  max-width: 520px;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+/* === BUTTONS === */
+.pf-cta-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.pf-btn {
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.pf-btn-primary {
+  background: #00ffb3;
+  color: #060b14;
+}
+
+.pf-btn-primary:hover {
+  background: #00e6a0;
+  transform: translateY(-1px);
+}
+
+.pf-btn-ghost {
+  background: transparent;
+  color: #94a3b8;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.pf-btn-ghost:hover {
+  border-color: #4f8bff;
+  color: #4f8bff;
+}
+
+/* === DIVIDER === */
+.pf-grid-line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 179, 0.15), transparent);
+}
+
+/* === SECTIONS === */
+.pf-section {
+  padding: 4rem 2.5rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.pf-section-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: #4f8bff;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.pf-section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f0f6ff;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+/* === ABOUT === */
+.pf-about-text {
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.pf-stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.pf-stat {
+  background: rgba(79, 139, 255, 0.06);
+  border: 1px solid rgba(79, 139, 255, 0.15);
+  border-radius: 10px;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.pf-stat-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #00ffb3;
+}
+
+.pf-stat-lbl {
+  font-size: 0.72rem;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+}
+
+/* === SKILLS === */
+.pf-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.8rem;
+}
+
+.pf-skill-chip {
+  background: rgba(6, 11, 20, 0.6);
+  border: 1px solid rgba(0, 255, 179, 0.15);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.pf-skill-chip:hover {
+  border-color: #00ffb3;
+  color: #00ffb3;
+  background: rgba(0, 255, 179, 0.05);
+}
+
+.pf-skill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4f8bff;
+  flex-shrink: 0;
+}
+
+.pf-skill-dot.dot-green {
+  background: #00ffb3;
+}
+
+/* === OFFERS === */
+.pf-offers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.pf-offer-card {
+  background: rgba(6, 11, 20, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.pf-offer-card:hover {
+  border-color: rgba(0, 255, 179, 0.3);
+}
+
+.pf-offer-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #4f8bff, #00ffb3);
+}
+
+.pf-offer-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(79, 139, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.9rem;
+}
+
+.pf-offer-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 0.4rem;
+}
+
+.pf-offer-desc {
+  font-size: 0.8rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* === PROJECTS === */
+.pf-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.pf-project-card {
+  background: rgba(6, 11, 20, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+
+.pf-project-card:hover {
+  border-color: rgba(79, 139, 255, 0.35);
+}
+
+.pf-project-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: #4f8bff;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.1em;
+}
+
+.pf-project-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 0.4rem;
+}
+
+.pf-project-desc {
+  font-size: 0.8rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.pf-project-tags {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.pf-tag-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(79, 139, 255, 0.1);
+  color: #4f8bff;
+  border: 1px solid rgba(79, 139, 255, 0.2);
+}
+
+/* === CONTACT === */
+.pf-contact-box {
+  background: rgba(0, 255, 179, 0.04);
+  border: 1px solid rgba(0, 255, 179, 0.15);
+  border-radius: 14px;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.pf-contact-box h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f0f6ff;
+  margin-bottom: 0.5rem;
+}
+
+.pf-contact-box p {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 1.5rem;
+}
+
+.pf-email {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: #00ffb3;
+  background: rgba(0, 255, 179, 0.07);
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 255, 179, 0.2);
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+/* === FOOTER === */
+.pf-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.5rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pf-footer-logo {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: #00ffb3;
+}
+
+.pf-footer p {
+  font-size: 0.75rem;
+  color: #334155;
+}
+
+/* === RESPONSIVE — MOBILE === */
+@media (max-width: 640px) {
+  .pf-nav {
+    padding: 1rem 1.2rem;
+  }
+
+  .pf-nav-links {
+    gap: 1rem;
+  }
+
+  .pf-nav-links a {
+    font-size: 0.75rem;
+  }
+
+  .pf-hero {
+    padding: 4rem 1.2rem 3rem;
+  }
+
+  .pf-section {
+    padding: 3rem 1.2rem;
+  }
+
+  .pf-stat-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+  }
+
+  .pf-stat-num {
+    font-size: 1.2rem;
+  }
+
+  .pf-footer {
+    padding: 1.2rem;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .pf-nav-links {
+    gap: 0.6rem;
+  }
+
+  .pf-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .pf-offers {
+    grid-template-columns: 1fr;
+  }
+
+  .pf-projects {
+    grid-template-columns: 1fr;
+  }
+}
